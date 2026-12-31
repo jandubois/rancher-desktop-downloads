@@ -1,13 +1,13 @@
-Total asset downloads today: 3217
+Total asset downloads today: 2891
 
 Top 10 assets by daily download count:
-- Rancher.Desktop.Setup.1.25.0.msi: 1261
-- Rancher.Desktop-1.25.0.aarch64.dmg: 781
-- Rancher.Desktop-1.25.0-mac.aarch64.zip: 676
-- Rancher.Desktop-1.25.0-mac.x86_64.zip: 149
-- Rancher.Desktop-1.25.0.x86_64.dmg: 132
+- Rancher.Desktop.Setup.1.25.0.msi: 1098
+- Rancher.Desktop-1.25.0.aarch64.dmg: 704
+- Rancher.Desktop-1.25.0-mac.aarch64.zip: 603
+- Rancher.Desktop-1.25.0-mac.x86_64.zip: 143
+- Rancher.Desktop-1.25.0.x86_64.dmg: 121
 - Rancher.Desktop.Setup.1.24.0.msi: 20
-- Rancher.Desktop.Setup.1.23.1.msi: 11
-- Rancher.Desktop.Setup.1.22.0.msi: 10
-- rancher-desktop-linux-v1.25.0.zip: 10
-- Rancher.Desktop.Setup.1.18.2.msi: 8
+- rancher-desktop-linux-v1.25.0.zip: 14
+- Rancher.Desktop-1.24.0.aarch64.dmg: 10
+- Rancher.Desktop.Setup.1.21.0.msi: 9
+- Rancher.Desktop.Setup.1.22.3.msi: 8
